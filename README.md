@@ -16,7 +16,7 @@
 
 ## 👋 About me
 
-I'm a **Software Engineer Intern at Seapos Payment Services**, building and maintaining full-stack web applications across frontend, backend, cloud, and delivery workflows.
+I'm a **FullStack Developer at Seapos Payment Services**, building and maintaining full-stack web applications across frontend, backend, cloud, and delivery workflows.
 
 - ⚙️ I build maintainable backend services with **Java, Spring Boot, Node.js, REST APIs, SQL, and MongoDB**
 - 🎨 I develop responsive product interfaces with **React and JavaScript**
